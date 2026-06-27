@@ -26,6 +26,12 @@ border-radius: 50%;
 border-radius: 999px;
 ```
 
+## 相关属性
+
+- [[border]] — 圆角与边框配合
+- [[box-shadow]] — 阴影会跟随圆角
+- [[width-height]] — `50%` 圆角需等宽高
+
 ## 使用技巧
 
 - 小圆角（4–8px）：卡片、输入框

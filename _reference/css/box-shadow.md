@@ -25,6 +25,13 @@ box-shadow: <offset-x> <offset-y> <blur> <spread> <color>;
 | spread | 扩散半径，可选，默认 0 |
 | color | 颜色值 |
 
+## 相关属性
+
+- [[rgba-hsla]] — 阴影颜色通常用半透明值
+- [[border-radius]] — 阴影会跟随圆角
+- [[transition]] — 阴影过渡动画
+- [[border]] — 常与阴影搭配做分层
+
 ## 示例
 
 ```css

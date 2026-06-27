@@ -40,6 +40,12 @@ transition: background 0.3s ease, transform 0.5s ease-out;
 | `ease-out` | 快→慢 |
 | `ease-in-out` | 慢→快→慢 |
 
+## 相关属性
+
+- [[transform]] — 最常见的过渡属性
+- [[box-shadow]] — 阴影过渡
+- [[rgba-hsla]] — 颜色过渡
+
 ## 使用技巧
 
 - 时长通常在 0.2s–0.5s，太慢会卡

@@ -40,6 +40,13 @@ backdrop-filter: blur(12px);
 -webkit-backdrop-filter: blur(12px);
 ```
 
+## 相关属性
+
+- [[rgba-hsla]] — 半透明背景色，让下层内容透出
+- [[border]] — 半透明边框增强玻璃边缘感
+- [[box-shadow]] — 配合阴影增强浮层感
+- [[border-radius]] — 圆角，毛玻璃卡片必备
+
 ## 相关参考
 
 - [[box-shadow]]
