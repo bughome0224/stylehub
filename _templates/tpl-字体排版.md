@@ -38,14 +38,3 @@ preview:
 
 - 
 
-## 实时预览
-
-<style>
-  /* 展示字体层级效果 */
-</style>
-<div class="type-demo">
-  <h1>标题一</h1>
-  <h2>标题二</h2>
-  <p>正文段落示例。</p>
-  <small>小字说明。</small>
-</div>

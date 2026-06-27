@@ -40,13 +40,3 @@ preview:
 
 - 
 
-## 实时预览
-
-<style>
-  /* 简化版页面布局 */
-</style>
-<div class="page-demo">
-  <header>Header</header>
-  <main>Main</main>
-  <footer>Footer</footer>
-</div>

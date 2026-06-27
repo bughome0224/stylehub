@@ -36,9 +36,3 @@ preview:
 
 - 
 
-## 实时预览
-
-<style>
-  /* 将关键样式放在这里 */
-</style>
-<div class="demo">示例内容</div>

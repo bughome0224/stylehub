@@ -34,14 +34,3 @@ preview:
 
 - 
 
-## 实时预览
-
-<style>
-  /* 用色块展示配色 */
-</style>
-<div style="display:flex;gap:8px;">
-  <div class="swatch-main">主色</div>
-  <div class="swatch-accent">强调</div>
-  <div class="swatch-bg">背景</div>
-  <div class="swatch-text">文字</div>
-</div>

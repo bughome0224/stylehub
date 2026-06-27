@@ -39,9 +39,3 @@ preview:
 
 - 
 
-## 实时预览
-
-<style>
-  /* 将关键动画放在这里 */
-</style>
-<div class="anim-demo">悬停/点击我</div>
