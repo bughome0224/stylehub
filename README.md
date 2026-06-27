@@ -9,6 +9,8 @@
 ├── CLAUDE.md          # AI 协作规则
 ├── _index/            # MOC 索引入口（按类型导航）
 ├── _templates/        # Obsidian 模板
+├── _reference/        # 知识参考（CSS/JS 属性速查）
+│   └── css/
 ├── notes/             # 所有样式笔记（扁平存放）
 └── assets/            # 截图、设计稿等附件
     └── screenshots/

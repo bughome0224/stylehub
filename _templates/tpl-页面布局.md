@@ -26,10 +26,33 @@ preview:
 | 间距系统 | |
 | 断点 | |
 
+## HTML 结构
+
+```html
+<!-- 页面 DOM 结构 -->
+```
+
 ## 关键样式
 
 ```css
 /* 核心布局 CSS */
+```
+
+## 完整代码
+
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    /* CSS */
+  </style>
+</head>
+<body>
+  <!-- HTML -->
+</body>
+</html>
 ```
 
 ## 适用场景

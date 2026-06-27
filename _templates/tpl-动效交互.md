@@ -21,6 +21,12 @@ preview:
 | 触发方式 | |
 | 重复 | |
 
+## HTML 结构
+
+```html
+<!-- DOM 结构 -->
+```
+
 ## 关键代码
 
 ```css
@@ -29,6 +35,27 @@ preview:
 
 ```js
 // 如涉及 JS 交互逻辑
+```
+
+## 完整代码
+
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    /* CSS */
+  </style>
+</head>
+<body>
+  <!-- HTML -->
+
+  <script>
+    // JS
+  </script>
+</body>
+</html>
 ```
 
 ## 适用场景
